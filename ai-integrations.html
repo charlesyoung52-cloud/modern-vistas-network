@@ -5,8 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>AI Integrations &amp; Autonomous Agents — Modern Vistas Network</title>
   <meta name="description" content="Embed practical, high-ROI AI agents, intelligent document extraction, and voice AI directly inside your software to execute hours of work in seconds." />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="author" content="Modern Vistas Network" />
+  <meta name="theme-color" content="#051329" />
   <link rel="canonical" href="https://modernvistasnetwork.com/ai-integrations.html" />
+  <link rel="manifest" href="site.webmanifest" />
+  <link rel="alternate" type="text/plain" title="LLM Context" href="https://modernvistasnetwork.com/llms.txt" />
   <!-- Open Graph / iMessage / WhatsApp / Social Cards -->
+  <meta property="og:locale" content="en_US" />
   <meta property="og:site_name" content="Modern Vistas Network" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="AI Integrations &amp; Autonomous Agents — Modern Vistas Network" />
@@ -24,6 +30,65 @@
   <meta name="twitter:description" content="Embed practical, high-ROI AI agents, intelligent document extraction, and voice AI directly inside your software to execute hours of work in seconds." />
   <meta name="twitter:image" content="https://modernvistasnetwork.com/assets/og-image.png" />
   <meta name="twitter:image:alt" content="Modern Vistas Network Logo" />
+  <!-- Structured Data (SEO & AIEO) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Service",
+        "@id": "https://modernvistasnetwork.com/ai-integrations.html#service",
+        "name": "AI Integrations & Autonomous Agents",
+        "serviceType": "Artificial Intelligence Integration & Custom LLM Agents",
+        "provider": {
+          "@type": "ProfessionalService",
+          "@id": "https://modernvistasnetwork.com/#organization",
+          "name": "Modern Vistas Network",
+          "url": "https://modernvistasnetwork.com/"
+        },
+        "url": "https://modernvistasnetwork.com/ai-integrations.html",
+        "description": "Practical, high-ROI AI agents, private RAG knowledge bases, intelligent document extraction, lead triage, and voice AI embedded directly inside your existing software stack."
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://modernvistasnetwork.com/" },
+          { "@type": "ListItem", "position": 2, "name": "AI Integrations", "item": "https://modernvistasnetwork.com/ai-integrations.html" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://modernvistasnetwork.com/ai-integrations.html#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What are practical AI integrations for everyday business operations?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "High-ROI AI integrations include intelligent document processing (extracting data from PDFs, invoices, and contracts in seconds), autonomous support and lead triage agents, private RAG search over internal manuals, and 24/7 voice AI assistants."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can AI agents connect directly to our existing software and APIs?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Rather than forcing your team to switch tools, we embed AI agents directly into your CRM, email, helpdesk, ERP, or custom applications so they can read context and execute approved actions automatically."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do AI integrations work with the Company AI Brain?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Individual AI agents can plug directly into a centralized Company AI Brain so every customer chatbot, employee assistant, document parser, and triage agent shares the same live, accurate company knowledge and database."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
   <!-- Favicons & App Icons -->
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
   <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png" />
@@ -253,10 +318,23 @@
       .footer-inner { flex-direction: column; text-align: center; gap: 12px; }
       .footer-links { flex-wrap: wrap; justify-content: center; gap: 10px 16px; }
     }
+    /* FAQ SECTION (SEO & AIEO) */
+    .faq-section { padding: 12px 0 40px; }
+    .faq-kicker { font-family: 'JetBrains Mono', monospace; font-size: 11px; font-weight: 700; color: var(--teal); letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 6px; }
+    .faq-title { font-family: 'Chakra Petch', sans-serif; font-size: 28px; color: var(--navy); margin-bottom: 20px; }
+    .faq-list { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+    .faq-item { background: #FFFFFF; border: 1px solid var(--border); border-radius: 14px; padding: 18px 20px; transition: border-color 0.2s ease, box-shadow 0.2s ease; }
+    .faq-item[open] { border-color: var(--teal); box-shadow: 0 10px 24px rgba(5, 19, 41, 0.06); }
+    .faq-item summary { font-family: 'Chakra Petch', sans-serif; font-size: 15.5px; font-weight: 700; color: var(--navy); cursor: pointer; list-style: none; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-item summary::after { content: "+"; font-family: 'JetBrains Mono', monospace; font-size: 18px; font-weight: 700; color: var(--teal); flex-shrink: 0; }
+    .faq-item[open] summary::after { content: "−"; }
+    .faq-item p { margin-top: 10px; font-size: 14px; color: var(--muted); line-height: 1.6; }
+    @media (max-width: 960px) { .faq-list { grid-template-columns: 1fr; } }
   </style>
 </head>
 <body>
-  <div class="navbar-wrap">
+  <header class="navbar-wrap">
     <div class="container navbar">
       <a href="index.html" class="brand-link" aria-label="Modern Vistas Network Home"><img src="assets/mvn-together-lockup-white.svg" alt="Modern Vistas Network — Custom Apps &amp; Automation" class="brand-logo" /></a>
       <button class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Toggle Navigation Menu" aria-expanded="false">
@@ -264,7 +342,7 @@
         <span class="bar"></span>
         <span class="bar"></span>
       </button>
-      <div class="nav-menu" id="nav-menu">
+      <nav class="nav-menu" id="nav-menu" aria-label="Primary Navigation">
         <ul class="nav-links">
           <li><a href="index.html">Home</a></li>
           <li><a href="company-ai-brain.html">Company AI Brain</a></li>
@@ -274,9 +352,9 @@
           <li><a href="ai-integrations.html" class="active">AI Integrations</a></li>
         </ul>
         <a href="#contact" class="btn btn-primary nav-cta">Book a Discovery Call →</a>
-      </div>
+      </nav>
     </div>
-  </div>
+  </header>
 
   <main>
     <section class="page-hero">
@@ -448,6 +526,27 @@
             <p>Zero-touch API and webhook pipelines that connect your entire software stack 24/7.</p>
             <span>Explore Automations →</span>
           </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq-section" id="faq" aria-labelledby="faq-heading">
+      <div class="container">
+        <div class="faq-kicker">AI INTEGRATIONS // FAQ</div>
+        <h2 class="faq-title" id="faq-heading">Common Questions About AI Integrations.</h2>
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>What are practical AI integrations for everyday business operations?</summary>
+            <p>High-ROI AI integrations include intelligent document processing (extracting data from PDFs, invoices, and contracts in seconds), autonomous support and lead triage agents, private RAG search over internal manuals, and 24/7 voice AI assistants.</p>
+          </details>
+          <details class="faq-item" open>
+            <summary>Can AI agents connect directly to our existing software and APIs?</summary>
+            <p>Yes. Rather than forcing your team to switch tools, we embed AI agents directly into your CRM, email, helpdesk, ERP, or custom applications so they can read context and execute approved actions automatically.</p>
+          </details>
+          <details class="faq-item" open>
+            <summary>How do AI integrations work with the Company AI Brain?</summary>
+            <p>Individual AI agents can plug directly into a centralized Company AI Brain so every customer chatbot, employee assistant, document parser, and triage agent shares the same live, accurate company knowledge and database.</p>
+          </details>
         </div>
       </div>
     </section>
